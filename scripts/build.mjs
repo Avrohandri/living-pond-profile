@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// Living Pond Profile · https://github.com/Avrohandri/living-pond-profile
+// Copyright (c) 2026 Faisol Rukmana (@Avrohandri). MIT License, see LICENSE.
 // Builds the koi pond SVG.
 //   node scripts/build.mjs --user Avrohandri              fetch contributions, write assets/koi-pond.svg
 //   node scripts/build.mjs --user Avrohandri --count 1234 skip the fetch

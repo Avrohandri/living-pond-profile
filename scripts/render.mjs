@@ -1,3 +1,6 @@
+// Living Pond Profile · https://github.com/Avrohandri/living-pond-profile
+// Copyright (c) 2026 Faisol Rukmana (@Avrohandri). MIT License, see LICENSE.
+
 // Koi pond SVG renderer in a glyph-grid style. Every cell of the pond holds one small
 // glyph (dash, dot, pill or ellipse) coloured by what lies there and turned to follow
 // its form. Koi are painted smoothly, then seen through a fixed grid of dots, so a
